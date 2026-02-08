@@ -1,0 +1,26 @@
+{
+  "description": "Map niche names to hashtags/keywords for categorizing videos. Used by report.py.",
+  "generic_hashtags": [
+    "fyp",
+    "foryou",
+    "foryoupage",
+    "viral",
+    "trending",
+    "tiktok",
+    "explorepage",
+    "tiktokviral",
+    "video",
+    "fy"
+  ],
+  "niches": {
+    "comedy": ["funny", "comedy", "memes", "humor", "joke", "lol"],
+    "family_baby": ["baby", "babies", "kids", "family", "mom", "dad", "parenting", "cute", "adorable"],
+    "fitness": ["fitness", "gym", "workout", "treino", "musculação", "exercise"],
+    "food_recipes": ["receita", "recipe", "food", "comida", "cooking", "culinária", "lowcarb", "diet"],
+    "home_diy": ["reform", "diy", "obra", "inspiracao", "decoration", "casa"],
+    "pets": ["gato", "cat", "cachorro", "dog", "pets", "animais", "catlovers", "resgate"],
+    "music_lyrics": ["music", "lyrics", "mpb", "songs", "lyricsvideo"],
+    "education_health": ["saude", "health", "anatomia", "ciência", "education", "curiosidades", "corpohumanocuriosidades"],
+    "sports": ["ufc", "mma", "sports", "futebol", "esportes"]
+  }
+}

@@ -1,0 +1,15 @@
+# Keep tokens out of version control
+ms_token.txt
+.env
+.env.local
+*.env
+
+# Optional: ignore large scraped outputs
+# trending_*.json
+# trending_*.txt
+# *_for_review.json
+
+__pycache__/
+*.pyc
+.venv/
+venv/
